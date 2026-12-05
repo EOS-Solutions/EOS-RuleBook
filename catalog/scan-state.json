@@ -7,7 +7,7 @@
       "prerelease": { "version": "30.0.47.38153-beta", "scannedAt": "2026-11-26T04:25:52Z" }
     },
     "alcops.analyzers": {
-      "stable": { "version": "1.4.0", "scannedAt": "2026-12-01T04:33:56Z" },
+      "stable": { "version": "1.4.1", "scannedAt": "2026-12-05T04:24:31Z" },
       "prerelease": { "version": "1.4.0-beta.1", "scannedAt": "2026-11-16T12:52:38Z" }
     }
   }
