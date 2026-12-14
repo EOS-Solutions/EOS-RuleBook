@@ -3,6 +3,7 @@
   "description": "Level pipeline, stage default, twins both. Generated from base/pipeline.ruleset.json plus overrides.json and quarantine.default.json; do not edit. Ids at their analyzer default are not listed.",
   "rules": [
     { "id": "AL0432", "action": "Error" },
+    { "id": "AL0479", "action": "Error" },
     { "id": "AL0605", "action": "None" },
     { "id": "AL0606", "action": "Error" },
     { "id": "AL0607", "action": "None" },
