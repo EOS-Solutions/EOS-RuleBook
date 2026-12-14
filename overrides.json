@@ -111,6 +111,7 @@
     { "id": "AS0132", "action": "None", "levels": ["pipeline"], "stages": ["default"] },
     { "id": "AS0133", "action": "None", "levels": ["pipeline"], "stages": ["default"] },
     { "id": "AS0138", "action": "None", "levels": ["pipeline"], "stages": ["default"] },
-    { "id": "PC0037", "action": "None", "levels": ["pipeline"], "stages": ["default"] }
+    { "id": "PC0037", "action": "None", "levels": ["pipeline"], "stages": ["default"] },
+    { "id": "AL0479", "action": "Error", "levels": ["*"], "stages": ["default"], "justification": "There must be only one translation item for each ID." }
   ]
 }

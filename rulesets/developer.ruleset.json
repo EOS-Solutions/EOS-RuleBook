@@ -3,6 +3,7 @@
   "description": "Level developer, stage default, twins both. Generated from base/developer.ruleset.json plus overrides.json and quarantine.default.json; do not edit. Ids at their analyzer default are not listed.",
   "rules": [
     { "id": "AL0432", "action": "Error" },
+    { "id": "AL0479", "action": "Error" },
     { "id": "AL0606", "action": "Error" },
     { "id": "AL0667", "action": "Error" },
     { "id": "AA0214", "action": "None" },
