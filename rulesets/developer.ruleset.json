@@ -18,6 +18,7 @@
     { "id": "AS0076", "action": "Error" },
     { "id": "PC0037", "action": "Hidden" },
     { "id": "AC0030", "action": "None" },
+    { "id": "AC0036", "action": "None" },
     { "id": "LC0008", "action": "None" },
     { "id": "LC0010", "action": "None" },
     { "id": "LC0090", "action": "None" },
